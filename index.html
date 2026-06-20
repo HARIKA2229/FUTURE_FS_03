@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Scoops Ice Cream</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>🍦 Sweet Scoops</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#flavors">Flavors</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>Delicious Ice Cream Made Fresh Daily</h1>
+        <p>Premium Flavors • Fresh Ingredients • Family Friendly</p>
+        <button onclick="scrollToMenu()">Explore Flavors</button>
+    </div>
+</section>
+
+<section id="flavors">
+    <h2>Our Popular Flavors</h2>
+
+    <div class="flavor-container">
+
+        <div class="card">
+            <h3>🍫 Chocolate Bliss</h3>
+            <p>Rich chocolate made from premium cocoa.</p>
+        </div>
+
+        <div class="card">
+            <h3>🍓 Strawberry Delight</h3>
+            <p>Fresh strawberries blended into creamy goodness.</p>
+        </div>
+
+        <div class="card">
+            <h3>🍦 Vanilla Dream</h3>
+            <p>Classic vanilla with a smooth creamy texture.</p>
+        </div>
+
+        <div class="card">
+            <h3>🥭 Mango Magic</h3>
+            <p>Refreshing tropical mango flavor.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+
+    <p>
+        Sweet Scoops has been serving handcrafted ice cream
+        for over 10 years. We use fresh ingredients and
+        unique recipes to create unforgettable flavors.
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <form id="contactForm">
+        <input type="text" placeholder="Your Name" required>
+
+        <input type="email" placeholder="Email Address" required>
+
+        <textarea placeholder="Your Message" required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+    <p id="successMsg"></p>
+</section>
+
+<footer>
+    <p>© 2025 Sweet Scoops Ice Cream Shop</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
